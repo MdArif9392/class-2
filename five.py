@@ -1,0 +1,5 @@
+eids = (101,202,303,404,505)
+print(eids)
+print(eids[-1])
+print(eids[-2])
+print(eids[3])
